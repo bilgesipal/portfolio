@@ -1,0 +1,217 @@
+# Bilge Şipal Sert, PhD  
+Applied AI Scientist | AI Systems Architect | NLP, LLM, Graph & Agentic AI
+
+I design and deliver production-oriented AI systems that combine research depth with practical system building. My work spans NLP, LLMs, retrieval-augmented generation, graph-oriented reasoning, agentic AI, speech systems, and scalable AI architectures across banking, telecom, travel, insurance, and enterprise AI platform settings.
+
+This portfolio highlights selected projects where I contributed as a researcher, technical lead, architect, and hands-on builder.
+
+## Focus Areas
+
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Graph-based learning and orchestration
+- Agentic AI systems
+- Speech-to-text and conversational AI
+- AI architecture and production deployment
+- Applied machine learning for enterprise systems
+- AI governance-aware platform design
+
+## Selected Delivery Projects
+
+### 1. Afiniti — NLP for Contact Center Data
+Worked on a patent-linked NLP pipeline for noisy contact-center transcripts. 
+The solution combined TF-IDF n-grams, Word2Vec, and XGBoost-based multi-stage classification to improve transcript 
+labeling and downstream next-best-action decisioning under noisy ASR conditions. 
+The approach outperformed BERT and ByT5 baselines in this setting and contributed to a patent-related workstream and conference publication. 
+
+
+**Highlights**
+- Noisy ASR transcript labeling
+- Multi-label classification pipeline
+- Classical ML outperforming neural baselines in noisy settings
+- Patent-linked research contribution
+
+[Project details](./projects/afiniti-nlp-patent.md)
+
+---
+
+### 2. TEB — Multi-Channel Feedback Classification on OpenShift
+Designed and deployed a hierarchical customer feedback classification system for approximately 20 channels including web, email,
+WhatsApp, mobile app, call center notes, and surveys. The solution used a hierarchical 
+XGBoost-based classifier and achieved around 85% multilabel accuracy while being about 
+10x faster than the legacy BERT-based system on CPU, enabling efficient on-prem deployment on Red Hat OpenShift. 
+
+**Highlights**
+- 20+ input channels
+- Hierarchical classification taxonomy
+- Real-time microservice architecture
+- Red Hat OpenShift deployment
+- Strong accuracy and CPU efficiency gains
+
+[Project details](./projects/teb-feedback-classification.md)
+
+---
+
+### 3. TEB — Secure RAG Q&A Platform
+Designed a Retrieval-Augmented Generation platform on OpenShift AI for secure internal document question-answering. 
+The platform integrated OCR, preprocessing, BERT-based embeddings, Qdrant vector search, Mistral-based generation,
+KServe deployment, observability, and auditability. The architecture was designed for compliance, scalability, and controlled enterprise access. 
+
+
+**Highlights**
+- OCR + embeddings + vector search + generation
+- BERT fine-tuning and Mistral integration
+- Qdrant, KServe, OpenShift AI
+- Secure and auditable enterprise RAG design
+
+[Project details](./projects/teb-rag-platform.md)
+
+---
+
+### 4. Bizigo / GraphMata — Multi-Agent Travel AI Platform
+Led the AI transformation of a B2B travel platform into an event-driven multi-agent orchestration system. 
+The platform introduced LLM and reflex-agent-based orchestration, 
+policy-aware automation, multi-channel interaction, and personalization on GCP/GKE.
+The system supported corporate travel workflows across chat, messaging, and email, and contributed to TÜBİTAK-funded work. 
+
+
+**Highlights**
+- Multi-agent orchestration
+- Event-driven architecture
+- GCP / Kubernetes deployment
+- Personalized and policy-aware travel workflows
+- Scientific and technical leadership
+
+[Project details](./projects/graphmata-travel-ai.md)
+
+---
+
+### 5. Insurance Claims Agentic AI MVP
+Designed an agentic AI claims evaluation architecture on Databricks/Azure for Romanian insurance operations. 
+The MVP focused on auditability, private networking, document intelligence, vector search, multi-agent orchestration,
+and regulatory alignment. The solution targeted faster claim processing, reduced manual work, and better traceability. 
+
+**Highlights**
+- Databricks-native architecture
+- Multi-agent claim evaluation pipeline
+- Vector search and document intelligence
+- Audit trail and regulatory compliance
+- Near real-time claims processing
+
+[Project details](./projects/claims-agentic-ai.md)
+
+---
+
+### 6. Getir — IT Issue Resolver Module
+Designed an AI-based IT support module integrated into an existing agentic assistant ecosystem on AWS. 
+The system combined intent detection, slot filling, RAG over Confluence content, Redis-based session memory, 
+MongoDB archival, and automated Jira/MCP ticket creation for unresolved issues.
+
+
+**Highlights**
+- Intent classification and slot filling
+- RAG for technical support workflows
+- Jira/MCP ticket creation
+- AWS-based integration architecture
+- Agentic assistant interoperability
+
+[Project details](./projects/getir-it-agent.md)
+
+## Selected Architecture & Platform Design Work
+
+### 7. Turkish Technology — Advanced AI Platform Reference Architecture
+Authored a reference architecture for enterprise-scale Generative AI and Agentic AI systems. 
+The architecture defines a layered platform including Interaction, AI Gateway, Orchestration, 
+Model Hub, MCP/Tool layer, DocAI/RAG, Governance & Security, Monitoring, and Infrastructure. 
+It emphasizes policy enforcement, auditability, model lifecycle control, controlled tool access, 
+and the separation of governance definition from enforcement across Gateway, Orchestration, Model Hub, and DocAI. 
+
+
+**Highlights**
+- AI Gateway + Orchestration + Model Hub + DocAI control-plane design
+- Governance-aware GenAI and agentic AI architecture
+- Zero-trust tool integration and MCP standardization
+- Prompt lineage, auditability, policy enforcement, and model risk control
+- Enterprise platform design for secure and scalable AI adoption
+
+[Architecture notes](./projects/turkish-technology-advanced-ai-platform.md)
+
+---
+
+### 8. Turkish Technology — Machine Learning Platform Reference Architecture
+Authored a reference architecture for enterprise machine learning systems covering the full ML lifecycle:
+data, feature engineering, model development, deployment, observability, governance, and DevSecOps/GitOps. 
+The design includes OpenShift AI, GPU/CPU separation, 
+feature store, model registry, explainability, retraining pipelines, monitoring, and security controls for regulated environments. 
+
+
+**Highlights**
+- End-to-end enterprise ML lifecycle architecture
+- Feature store, model registry, model card, and retraining design
+- Monitoring for drift, latency, and accuracy decay
+- Governance, explainability, and regulated-environment controls
+- DevSecOps and GitOps alignment for ML delivery
+
+[Architecture notes](./projects/turkish-technology-ml-platform.md)
+
+## Research, Publications & Patent
+
+My research spans mathematics, machine learning, NLP, and graph-based learning, with publications in areas such as word sense disambiguation, 
+semantic diffusion, text classification, and few-shot learning. I have published journal and conference work, 
+completed graduate research in mathematics, and contributed to patent-linked industrial NLP innovation.
+
+**Selected publications**
+- *Enhancing the performance of WSD task using regularized GNNs with semantic diffusion* — IEEE Access, 2023 
+- *Hyperbolic centroid calculations for text classification* — arXiv, 2022 
+- *Word sense disambiguation using semantic kernels with class-based term values* — Turkish Journal of Electrical Engineering and Computer Sciences, 2019 
+- *A multi-label few-shot learning with combinations of layers* — Intelligent Systems Conference, 2023
+
+**Graduate research**
+- PhD, *Border basis schemes* — Universität Passau, 2017 
+- Master’s, *Gröbner bases and some applications* — Koç University, 2007 
+
+**Patent**
+- *Natural language processing with contact center data* — WO2024020171A2, 2024 
+## Full Portfolio
+
+[Download full portfolio PDF](./portfolio.pdf)
+
+## Tech Stack
+
+**Languages & Frameworks**  
+Python, FastAPI, PyTorch, LangGraph, LangChain
+
+**LLM / NLP / AI**  
+OpenAI, Mistral, Whisper, BERT, RAG, vector search, hierarchical classification, agentic workflows
+
+**Infra / Platforms**  
+Red Hat OpenShift, OpenShift AI, GCP/GKE, AWS, Azure Databricks, KServe, Docker, Kubernetes
+
+**Data / Storage / Search**  
+Qdrant, PostgreSQL, Redis, MySQL, MongoDB, Delta Lake, Unity Catalog, PgVector
+
+**Observability / Security / Ops**  
+Grafana, Prometheus, Kibana, Istio, CyberArk Conjur, private endpoints, audit-focused AI design
+
+## What I Build
+
+I am most interested in roles and collaborations at the intersection of:
+
+- applied AI research
+- production-grade AI systems
+- language and knowledge systems
+- graph and retrieval-based intelligence
+- agentic orchestration
+- decision-support and enterprise AI
+- AI platform and reference architecture design
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/bilge-sipal-sert-phd-5807a1158](https://www.linkedin.com/in/bilge-sipal-sert-phd-5807a1158)
+- GitHub: [github.com/bilgesipal](https://github.com/bilgesipal)
+
+---
+
+*Note: Some code and internal implementation details are not public due to enterprise confidentiality. 
+Please reach out if you would like to discuss specific technical contributions in more detail.*
