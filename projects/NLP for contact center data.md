@@ -57,7 +57,7 @@ These labels are then used to construct or update a pairing model for next-best-
 - Learns agent-contact type-action probabilities from labeled transcripts
 - Deployed to recommend next-best action/offer during live routing and assistance
 
-![Architecture](./assets/AtexPro for Afiniti.jpg)
+![Architecture](../assets/AtexPro_for_Afiniti.jpg)
 
 ## Methods & Techniques
 
