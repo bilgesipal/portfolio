@@ -85,7 +85,7 @@ Project details: [IVR Speech-to-Text Modernization on Red Hat OpenShift](./proje
 
 ---
 
-### 5. Bizigo / GraphMata — Multi-Agent Travel AI Platform
+### 5.  GraphMata — Multi-Agent Travel AI Platform (for BIZIGO)
 Led the AI transformation of a B2B travel platform into an event-driven multi-agent orchestration system. 
 The platform introduced LLM and reflex-agent-based orchestration, 
 policy-aware automation, multi-channel interaction, and personalization on GCP/GKE.
@@ -99,11 +99,11 @@ The system supported corporate travel workflows across chat, messaging, and emai
 - Personalized and policy-aware travel workflows
 - Scientific and technical leadership
 
-[Project details](./projects/graphmata-travel-ai.md)
+Project details:  [GraphMata — Multi-Agent Travel AI Platform](./projects/multi-agent_travel_ai_platform.md)
 
 ---
 
-### 6. Insurance Claims Agentic AI MVP
+### 6. Insurance Claims Agentic AI MVP (for NN)
 Designed an agentic AI claims evaluation architecture on Databricks/Azure for Romanian insurance operations. 
 The MVP focused on auditability, private networking, document intelligence, vector search, multi-agent orchestration,
 and regulatory alignment. The solution targeted faster claim processing, reduced manual work, and better traceability. 
@@ -119,7 +119,7 @@ and regulatory alignment. The solution targeted faster claim processing, reduced
 
 ---
 
-### 7. Getir — IT Issue Resolver Module
+### 7. IT Issue Resolver Module (for Getir)
 Designed an AI-based IT support module integrated into an existing agentic assistant ecosystem on AWS. 
 The system combined intent detection, slot filling, RAG over Confluence content, Redis-based session memory, 
 MongoDB archival, and automated Jira/MCP ticket creation for unresolved issues.
@@ -151,7 +151,7 @@ and the separation of governance definition from enforcement across Gateway, Orc
 - Prompt lineage, auditability, policy enforcement, and model risk control
 - Enterprise platform design for secure and scalable AI adoption
 
-[Architecture notes](./projects/turkish-technology-advanced-ai-platform.md)
+
 
 ---
 
@@ -169,7 +169,7 @@ feature store, model registry, explainability, retraining pipelines, monitoring,
 - Governance, explainability, and regulated-environment controls
 - DevSecOps and GitOps alignment for ML delivery
 
-[Architecture notes](./projects/turkish-technology-ml-platform.md)
+
 
 ## Research, Publications & Patent
 

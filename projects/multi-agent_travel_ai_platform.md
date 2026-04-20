@@ -1,4 +1,4 @@
-# 5- Bizigo / GraphMata — Multi-Agent Travel AI Platform (GCP-GKE)
+# 5- GraphMata — Multi-Agent Travel AI Platform (GCP-GKE)
 
 ## Attributes
 
