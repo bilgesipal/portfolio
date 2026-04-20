@@ -3,7 +3,7 @@
 **Title:** Natural Language Processing with Contact Center Data (WO2024020171A2)  
 **Accounts:** AT&T and Bouygues - AFINITI  
 **Publication Date:** 25 Jan 2024  
-**Done:** 2020-2023
+**Done:** 2021-2022
 
 ## My Reference Work
 
@@ -57,7 +57,7 @@ These labels are then used to construct or update a pairing model for next-best-
 - Learns agent-contact type-action probabilities from labeled transcripts
 - Deployed to recommend next-best action/offer during live routing and assistance
 
-![Architecture](../assets/AtexPro_for_Afiniti.jpg)
+![Architecture](../assets/AtexPro%20for%20Afiniti.jpg)
 
 ## Methods & Techniques
 
