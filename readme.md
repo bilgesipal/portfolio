@@ -32,7 +32,7 @@ The approach outperformed BERT and ByT5 baselines in this setting and contribute
 - Classical ML outperforming neural baselines in noisy settings
 - Patent-linked research contribution
 
-Project details: [NLP for Contact Center Data](./projects/NLP_for_contact_center_data.md)
+Project details: [NLP for Contact Center Data](./projects/nlp_for_contact_center_data.md)
 
 ---
 
@@ -49,7 +49,7 @@ XGBoost-based classifier and achieved around 85% multilabel accuracy while being
 - Red Hat OpenShift deployment
 - Strong accuracy and CPU efficiency gains
 
-Project details: [Multi-Channel Feedback Classification on Openshift ](./projects/Multi-Channel_Feedback_Classification_on_OpenShift.md)
+Project details: [Multi-Channel Feedback Classification on Openshift ](projects/multi-channel_feedback_classification_on_openShift.md)
 
 ---
 
@@ -64,8 +64,7 @@ KServe deployment, observability, and auditability. The architecture was designe
 - BERT fine-tuning and Mistral integration
 - Qdrant, KServe, OpenShift AI
 - Secure and auditable enterprise RAG design
-
-[Project details](./projects/teb-rag-platform.md)
+Project details: [Secure RAG Q&A Platform](projects/secure_rag_qa_platform.md)
 
 ---
 
@@ -82,11 +81,11 @@ The solution was built for near real-time processing on on-prem OpenShift, with 
 - Dockerized deployment on Red Hat OpenShift
 - Designed as a candidate replacement for the existing 3rd vendor STT system
 
-[Project details](./projects/teb-ivr-stt-openshift.md)
+Project details: [IVR Speech-to-Text Modernization on Red Hat OpenShift](./projects/stt_for_ivr_openshift.md)
 
 ---
 
-### 4. Bizigo / GraphMata — Multi-Agent Travel AI Platform
+### 5. Bizigo / GraphMata — Multi-Agent Travel AI Platform
 Led the AI transformation of a B2B travel platform into an event-driven multi-agent orchestration system. 
 The platform introduced LLM and reflex-agent-based orchestration, 
 policy-aware automation, multi-channel interaction, and personalization on GCP/GKE.
@@ -104,7 +103,7 @@ The system supported corporate travel workflows across chat, messaging, and emai
 
 ---
 
-### 5. Insurance Claims Agentic AI MVP
+### 6. Insurance Claims Agentic AI MVP
 Designed an agentic AI claims evaluation architecture on Databricks/Azure for Romanian insurance operations. 
 The MVP focused on auditability, private networking, document intelligence, vector search, multi-agent orchestration,
 and regulatory alignment. The solution targeted faster claim processing, reduced manual work, and better traceability. 
@@ -120,7 +119,7 @@ and regulatory alignment. The solution targeted faster claim processing, reduced
 
 ---
 
-### 6. Getir — IT Issue Resolver Module
+### 7. Getir — IT Issue Resolver Module
 Designed an AI-based IT support module integrated into an existing agentic assistant ecosystem on AWS. 
 The system combined intent detection, slot filling, RAG over Confluence content, Redis-based session memory, 
 MongoDB archival, and automated Jira/MCP ticket creation for unresolved issues.
@@ -137,7 +136,7 @@ MongoDB archival, and automated Jira/MCP ticket creation for unresolved issues.
 
 ## Selected Architecture & Platform Design Work
 
-### 7. Turkish Technology — Advanced AI Platform Reference Architecture
+### 8. Turkish Technology — Advanced AI Platform Reference Architecture
 Authored a reference architecture for enterprise-scale Generative AI and Agentic AI systems. 
 The architecture defines a layered platform including Interaction, AI Gateway, Orchestration, 
 Model Hub, MCP/Tool layer, DocAI/RAG, Governance & Security, Monitoring, and Infrastructure. 
@@ -156,7 +155,7 @@ and the separation of governance definition from enforcement across Gateway, Orc
 
 ---
 
-### 8. Turkish Technology — Machine Learning Platform Reference Architecture
+### 9. Turkish Technology — Machine Learning Platform Reference Architecture
 Authored a reference architecture for enterprise machine learning systems covering the full ML lifecycle:
 data, feature engineering, model development, deployment, observability, governance, and DevSecOps/GitOps. 
 The design includes OpenShift AI, GPU/CPU separation, 
