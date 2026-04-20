@@ -32,7 +32,7 @@ The approach outperformed BERT and ByT5 baselines in this setting and contribute
 - Classical ML outperforming neural baselines in noisy settings
 - Patent-linked research contribution
 
-[Project details](./projects/afiniti-nlp-patent.md)
+Project details: [NLP for Contact Center Data](./projects/NLP%20for%20contact%20center%20data.md)
 
 ---
 
