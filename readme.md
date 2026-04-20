@@ -32,7 +32,7 @@ The approach outperformed BERT and ByT5 baselines in this setting and contribute
 - Classical ML outperforming neural baselines in noisy settings
 - Patent-linked research contribution
 
-Project details: [NLP for Contact Center Data](./projects/NLP%20for%20contact%20center%20data.md)
+Project details: [NLP for Contact Center Data](./projects/NLP_for_contact_center_data.md)
 
 ---
 
@@ -49,7 +49,7 @@ XGBoost-based classifier and achieved around 85% multilabel accuracy while being
 - Red Hat OpenShift deployment
 - Strong accuracy and CPU efficiency gains
 
-[Project details](./projects/teb-feedback-classification.md)
+Project details: [Multi-Channel Feedback Classification on Openshift ](./projects/Multi-Channel_Feedback_Classification_on_OpenShift.md)
 
 ---
 
@@ -66,6 +66,23 @@ KServe deployment, observability, and auditability. The architecture was designe
 - Secure and auditable enterprise RAG design
 
 [Project details](./projects/teb-rag-platform.md)
+
+---
+
+### 4. TEB — IVR Speech-to-Text Modernization on Red Hat OpenShift
+Led a proof-of-concept to evaluate and deploy an alternative IVR speech-to-text pipeline for TEB on Red Hat OpenShift.  
+The work included benchmarking Whisper and GGML variants, fine-tuning Whisper-small on IVR-specific data, and designing a containerized inference service with FFmpeg-based audio preprocessing and asynchronous transcription.  
+The solution was built for near real-time processing on on-prem OpenShift, with support for CPU/GPU deployment and downstream integration into TEB’s NLP classification workflows.  
+
+**Highlights**
+- Benchmarking of Whisper (small, base, large) and GGML models
+- Fine-tuned Whisper-small on IVR-domain data
+- FFmpeg preprocessing + Torch-based model serving
+- Async inference pipeline for improved throughput
+- Dockerized deployment on Red Hat OpenShift
+- Designed as a candidate replacement for the existing 3rd vendor STT system
+
+[Project details](./projects/teb-ivr-stt-openshift.md)
 
 ---
 

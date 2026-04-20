@@ -101,7 +101,7 @@ The MVP demonstrates that TEB Bank can run intelligent multi-channel customer fe
 - Architecture enforces security and compliance via **F5** and **Conjur**
 - Business teams gain faster customer insight loops and reduced manual workload
 
-[Architecture Diagram](../assets/cocl.png)
+![Architecture](../assets/cocl.png)
 
 
 ## Key Business Outcomes
