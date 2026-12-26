@@ -161,13 +161,69 @@ data, feature engineering, model development, deployment, observability, governa
 The design includes OpenShift AI, GPU/CPU separation, 
 feature store, model registry, explainability, retraining pipelines, monitoring, and security controls for regulated environments. 
 
-
 **Highlights**
 - End-to-end enterprise ML lifecycle architecture
 - Feature store, model registry, model card, and retraining design
 - Monitoring for drift, latency, and accuracy decay
 - Governance, explainability, and regulated-environment controls
 - DevSecOps and GitOps alignment for ML delivery
+
+---
+
+### 10. FIYUU — ORDER BATCHING & COURIER
+
+ #### OPERATIONS OPTIMIZATION
+**Role:** Senior AI Engineer, GiniTalent — contracted to fiyuu (ATA Express)
+**Project Scope:** Operations research, simulation, and parameter optimization
+
+**Executive Summary**
+As fiyuu’s first and only AI engineer, I designed and implemented a decision-support framework to evaluate
+how restaurant orders can be grouped into delivery packages while balancing courier availability and
+customer delivery times. I translated operational rules into an event-driven simulation, optimized hub-specific
+parameters, and developed a Mixed-Integer Linear Programming (MILP) benchmark. The study covered
+39,637 delivered orders across 12 hubs, with separate periods for parameter selection and validation.
+
+**Problem & Motivation**
+
+Order batching depends on geographic proximity, restaurant preparation times, order arrival patterns, courier
+availability, and delivery constraints. The objective was to distinguish opportunities achievable through
+configuration changes from limitations associated with demand patterns, operational constraints, and
+sequential assignment decisions.
+
+**Solution Overview**
+ **1. Operational Data Pipeline:** Built a Python and PostgreSQL pipeline combining orders, delivery estimates,
+courier assignments, package records, and hub capacity events. Produced a validated order-level dataset
+with 61 fields, with join-cardinality checks, duplicate detection, and consistent timezone handling.
+
+**2. Event-Driven Simulation:** Developed a simulator that processes orders chronologically, maintains open
+packages, assigns couriers, and calculates pickup and delivery routes. Modelled restaurant proximity,
+customer hexagons, route corridors, preparation times, shifts, and conditional third-order eligibility. Applied a
+40-minute order-to-delivery constraint when evaluating merges and measured subsequent violations.
+
+**3. Hub Parameter Optimization:** Used Optuna GridSampler to evaluate 960 configurations per hub,
+varying hexagon resolution, customer proximity radius, courier search distance, and restaurant pickup
+distance. Evaluated delivery-time and assignment constraints, including a scenario separating shopping-mall
+and non-mall restaurants.
+
+**4. MILP Benchmarking:** Formulated order grouping as a set-partitioning problem using SciPy MILP and
+HiGHS. Compared sequential simulation with a retrospective optimization benchmark, recorded solver gaps,
+and verified that every order belonged to exactly one selected package.
+
+**Validation & Results**
+Selected parameters on six days of operational data and evaluated frozen configurations on four subsequent
+days. Across 16,841 validation orders, simulated package count decreased from 10,502 to 9,788: 714
+fewer packages (6.8%). Orders per package increased from 1.604 to 1.721 (7.3%). Three hubs accounted
+for approximately 90% of the simulated package reduction. Results are offline improvements against the
+existing-configuration model baseline; production savings require operational validation.
+
+**Role & Contribution**
+Owned problem formulation, SQL extraction, simulation development, parameter search, MILP modelling,
+and technical documentation. Produced hub-level recommendations showing batching gains, customer
+delivery-time trade-offs, and priorities for controlled operational pilots.
+Technology: Python · PostgreSQL · pandas · NumPy · Shapely · Optuna · SciPy · HiGHS · Jupyter
+
+
+
 
 
 
